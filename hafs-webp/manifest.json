@@ -1,0 +1,219 @@
+{
+ "edition": "hafs-kfqc",
+ "format": "webp",
+ "width": 650,
+ "pages": 604,
+ "juz": [
+  {
+   "juz": 1,
+   "first": 1,
+   "last": 21,
+   "file": "hafs-juz01.zip",
+   "bytes": 1090580
+  },
+  {
+   "juz": 2,
+   "first": 22,
+   "last": 41,
+   "file": "hafs-juz02.zip",
+   "bytes": 1142306
+  },
+  {
+   "juz": 3,
+   "first": 42,
+   "last": 61,
+   "file": "hafs-juz03.zip",
+   "bytes": 1127862
+  },
+  {
+   "juz": 4,
+   "first": 62,
+   "last": 81,
+   "file": "hafs-juz04.zip",
+   "bytes": 1116330
+  },
+  {
+   "juz": 5,
+   "first": 82,
+   "last": 101,
+   "file": "hafs-juz05.zip",
+   "bytes": 1132258
+  },
+  {
+   "juz": 6,
+   "first": 102,
+   "last": 121,
+   "file": "hafs-juz06.zip",
+   "bytes": 1130296
+  },
+  {
+   "juz": 7,
+   "first": 122,
+   "last": 141,
+   "file": "hafs-juz07.zip",
+   "bytes": 1165438
+  },
+  {
+   "juz": 8,
+   "first": 142,
+   "last": 161,
+   "file": "hafs-juz08.zip",
+   "bytes": 1112478
+  },
+  {
+   "juz": 9,
+   "first": 162,
+   "last": 181,
+   "file": "hafs-juz09.zip",
+   "bytes": 1122722
+  },
+  {
+   "juz": 10,
+   "first": 182,
+   "last": 201,
+   "file": "hafs-juz10.zip",
+   "bytes": 1097834
+  },
+  {
+   "juz": 11,
+   "first": 202,
+   "last": 221,
+   "file": "hafs-juz11.zip",
+   "bytes": 1128490
+  },
+  {
+   "juz": 12,
+   "first": 222,
+   "last": 241,
+   "file": "hafs-juz12.zip",
+   "bytes": 1132946
+  },
+  {
+   "juz": 13,
+   "first": 242,
+   "last": 261,
+   "file": "hafs-juz13.zip",
+   "bytes": 1115972
+  },
+  {
+   "juz": 14,
+   "first": 262,
+   "last": 281,
+   "file": "hafs-juz14.zip",
+   "bytes": 1120976
+  },
+  {
+   "juz": 15,
+   "first": 282,
+   "last": 301,
+   "file": "hafs-juz15.zip",
+   "bytes": 1146324
+  },
+  {
+   "juz": 16,
+   "first": 302,
+   "last": 321,
+   "file": "hafs-juz16.zip",
+   "bytes": 1165534
+  },
+  {
+   "juz": 17,
+   "first": 322,
+   "last": 341,
+   "file": "hafs-juz17.zip",
+   "bytes": 1085646
+  },
+  {
+   "juz": 18,
+   "first": 342,
+   "last": 361,
+   "file": "hafs-juz18.zip",
+   "bytes": 1160376
+  },
+  {
+   "juz": 19,
+   "first": 362,
+   "last": 381,
+   "file": "hafs-juz19.zip",
+   "bytes": 1177024
+  },
+  {
+   "juz": 20,
+   "first": 382,
+   "last": 401,
+   "file": "hafs-juz20.zip",
+   "bytes": 1098176
+  },
+  {
+   "juz": 21,
+   "first": 402,
+   "last": 421,
+   "file": "hafs-juz21.zip",
+   "bytes": 1124826
+  },
+  {
+   "juz": 22,
+   "first": 422,
+   "last": 441,
+   "file": "hafs-juz22.zip",
+   "bytes": 1130480
+  },
+  {
+   "juz": 23,
+   "first": 442,
+   "last": 461,
+   "file": "hafs-juz23.zip",
+   "bytes": 1185074
+  },
+  {
+   "juz": 24,
+   "first": 462,
+   "last": 481,
+   "file": "hafs-juz24.zip",
+   "bytes": 1099348
+  },
+  {
+   "juz": 25,
+   "first": 482,
+   "last": 501,
+   "file": "hafs-juz25.zip",
+   "bytes": 1139502
+  },
+  {
+   "juz": 26,
+   "first": 502,
+   "last": 521,
+   "file": "hafs-juz26.zip",
+   "bytes": 1172270
+  },
+  {
+   "juz": 27,
+   "first": 522,
+   "last": 541,
+   "file": "hafs-juz27.zip",
+   "bytes": 1183304
+  },
+  {
+   "juz": 28,
+   "first": 542,
+   "last": 561,
+   "file": "hafs-juz28.zip",
+   "bytes": 1156058
+  },
+  {
+   "juz": 29,
+   "first": 562,
+   "last": 581,
+   "file": "hafs-juz29.zip",
+   "bytes": 1208046
+  },
+  {
+   "juz": 30,
+   "first": 582,
+   "last": 604,
+   "file": "hafs-juz30.zip",
+   "bytes": 1179472
+  }
+ ],
+ "totalBytes": 34147948
+}
